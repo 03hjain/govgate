@@ -1,0 +1,21 @@
+labelling done 0.8140703517587939 0.9363484087102177
+lat C0 [0.37258539999811546, np.float64(0.006248526043611253)]
+lat C1 [0.3947922999941511, np.float64(0.0023707824658261013)]
+lat C2 [1.0266192000017327, np.float64(0.04753412237411015)]
+lat C3 [5.2173607999861815, np.float64(0.03873683779422097)]
+stages {'auth': 0.01991349995478231, 'data': 0.5463830000280723, 'pdp': 0.022287000035703386, 'xform': 3.916057000026285, 'rep': 2.3672990000704885}
+rules 10 [5.517657333371062, np.float64(0.06901595965168567)] 0.25352850002491323
+rules 100 [5.632048333325201, np.float64(0.09791782660824191)] 0.26824050002005606
+rules 1000 [5.638518499987792, np.float64(0.15698582514986112)] 0.32840450001003774
+rules 10000 [6.222069833351422, np.float64(0.05565660332045951)] 0.8987024999669302
+conc C0 1 [2452.777073168881, np.float64(256.14447981671657)]
+conc C3 1 [126.59343530551374, np.float64(1.7346628494510015)]
+conc C0 8 [2987.4132633278437, np.float64(1231.8805999051765)]
+conc C3 8 [172.28417046340024, np.float64(3.3246098755792883)]
+conc C0 32 [3117.231163168386, np.float64(697.933141370532)]
+conc C3 32 [180.6429354398361, np.float64(5.675378682217729)]
+exposure done
+manifest done
+fail closed {'requests_before': 381, 'requests_during': 16, 'mean_cols_before': 73, 'mean_cols_during': 4.5625, 'frac_requests_with_any_data_during': 0.0625, 'median_latency_ms_during': 205.8726289999413, 'median_latency_ms_before': 5.292728999961582, 'mean_denied_attrs_per_request_before': 1, 'mean_denied_attrs_per_request_during': 0.0625}
+fail cached {'requests_before': 382, 'requests_during': 16, 'mean_cols_before': 73, 'mean_cols_during': 39.25, 'frac_requests_with_any_data_during': 1.0, 'median_latency_ms_during': 206.43401400002404, 'median_latency_ms_before': 5.217907499968533, 'mean_denied_attrs_per_request_before': 1, 'mean_denied_attrs_per_request_during': 1}
+ALL DONE
